@@ -1,4 +1,4 @@
-MVVM Redux is a lib to help you apply the redux concepts in your project base in MVVM.
+MVVM Redux is a lib to help you apply the redux concepts in your project based in MVVM.
 
 ![Flow](https://github.com/GabrielBrasileiro/mvvm-redux/blob/master/docs/images/flow.png)
 
